@@ -1,0 +1,107 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fffaf3;
+}
+
+header {
+    background: #351b12;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.hero {
+    background: #8b3e20;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.btn {
+    background: orange;
+    color: black;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.foods {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.food {
+    background: white;
+    padding: 20px;
+    width: 200px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+button {
+    background: #8b3e20;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+footer {
+    background: #351b12;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+#cart {
+    background: #f3e5d8;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+#cart-items p {
+    background: white;
+    padding: 12px;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+#cart button {
+    margin-left: 10px;
+    border-radius: 5px;
+}
+#checkout-form {
+    background: white;
+    padding: 25px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+#checkout-form input {
+    display: block;
+    width: 80%;
+    padding: 12px;
+    margin: 12px auto;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#checkout-form button {
+    padding: 12px 25px;
+    border-radius: 5px;
+}
